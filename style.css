@@ -1,0 +1,56 @@
+body {
+    background: radial-gradient(circle, #000000, #242222);
+}
+
+
+.parent-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.firkant {
+    position: absolute;
+    z-index: 1;
+    animation: firkant 2s  linear infinite;;
+    transform-origin: 30px 30px;
+}
+.sirkel {
+    z-index: 1;
+    animation: 2s  sirkel ease-in infinite;
+    transform-origin: 30px 30px;
+}
+.trekant {
+    z-index: 1;
+    animation: 2s  trekant ease-in-out infinite ;
+    transform-origin: 30px 30px;
+} 
+
+
+@keyframes firkant {
+
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes sirkel {
+
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+@keyframes trekant {
+
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotateX(360deg);
+    }
+}
